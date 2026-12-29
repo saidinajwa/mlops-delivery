@@ -1,0 +1,8 @@
+.git
+.github
+venv
+mlruns
+mlartifacts
+mlflow.db
+**/__pycache__
+.env
